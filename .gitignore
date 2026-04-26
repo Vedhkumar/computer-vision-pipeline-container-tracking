@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Model weights
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+
+# Data
+data/uploads/*
+data/outputs/*
+!data/samples/.gitkeep
+!data/uploads/.gitkeep
+!data/outputs/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Benchmark results
+benchmarks/results/*.json
+benchmarks/results/*.csv
+!benchmarks/results/.gitkeep
+
+# Docker
+docker-compose.override.yml
+EXPLANATION.md

@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Python Dependencies — Computer Vision Pipeline for Container Tracking
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core ML / Computer Vision ───────────────────────────────────────────────
+ultralytics==8.2.103          # YOLOv8 object detection framework
+opencv-python-headless==4.10.0.84  # OpenCV without GUI (server-friendly)
+numpy==1.26.4                 # Numerical computation backbone
+
+# ── OCR ─────────────────────────────────────────────────────────────────────
+pytesseract==0.3.13           # Python wrapper for Tesseract OCR engine
+Pillow==10.4.0                # Image processing for OCR pre-processing
+
+# ── API Framework ───────────────────────────────────────────────────────────
+fastapi==0.115.4              # High-performance async API framework
+uvicorn[standard]==0.32.0     # ASGI server for FastAPI
+python-multipart==0.0.12      # File upload support for FastAPI
+websockets==13.1              # WebSocket support for live feeds
+
+# ── Data Validation / Serialization ─────────────────────────────────────────
+pydantic==2.9.2               # Data validation and settings management
+pydantic-settings==2.6.0      # .env-based configuration via Pydantic
+
+# ── Monitoring & Logging ────────────────────────────────────────────────────
+loguru==0.7.2                 # Structured logging with zero-config setup
+prometheus-client==0.21.0     # Prometheus metrics instrumentation
+
+# ── Testing ─────────────────────────────────────────────────────────────────
+pytest==8.3.3                 # Testing framework
+pytest-asyncio==0.24.0        # Async test support
+httpx==0.27.2                 # Async HTTP client for API testing
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+python-dotenv==1.0.1          # .env file loader
+scipy==1.14.1                 # Scientific computing (IoU calculation)
